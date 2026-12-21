@@ -131,7 +131,7 @@ data "aws_iam_policy_document" "lambda" {
 
 module "iam_role" {
   source  = "clouddrove/iam-role/aws"
-  version = "1.4.0"
+  version = "1.5.0"
 
   name        = "${var.name}-role"
   environment = var.environment
